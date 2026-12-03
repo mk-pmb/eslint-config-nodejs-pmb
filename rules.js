@@ -11,6 +11,7 @@ const configDeps = [
 const devDepPatternsGen = require('./devDepPatterns.js');
 
 const ignorePatterns = [
+  '*.@*',
   '/build/output/',
   '/dist.*',
   '/dist/',
