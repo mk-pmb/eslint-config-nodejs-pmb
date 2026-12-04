@@ -11,7 +11,10 @@ const configDeps = [
 const devDepPatternsGen = require('./devDepPatterns.js');
 
 const ignorePatterns = [
-  '*.@*',
+  // !! It's easier for projects to _add_ ignore patterns than to disable ours!
+
+  // '*.@*', // nope, too broad: in some projects we _want_ to lint those.
+
   '/build/output/',
   '/dist.*',
   '/dist/',
