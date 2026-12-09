@@ -1,5 +1,5 @@
 { "name": "eslint-config-nodejs-pmb",
-  "version": "0.3.19",
+  "version": "0.3.20",
   "description": "My favorite eslint rules.",
   "keywords": [],
 
@@ -20,6 +20,9 @@
   "directories": { "test": "test" },
   "eslintConfig": { "extends": "." },
 
+  "overrides": {
+    "glob": "^14.0.6"
+  },
   "dependencies": {
     "@babel/eslint-parser": "^7.25.9",
     "eslint-config-airbnb-base": "^15.0.0",
