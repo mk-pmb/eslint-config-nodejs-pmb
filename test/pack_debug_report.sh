@@ -14,6 +14,7 @@ function pdr_cli_init () {
   mkdir --parents -- "$PFX"
   PFX+='/debug.'
   zip -r9 "$PFX".node_modules.zip -- node_modules/ package*.json
+  nodejs test/dumpAsYaml.mjs >"$PFX".effective_rules.yaml
   ( cd .ghciu && zip -r9 "$PFX".ghciu_logs.zip -- log* )
 }
 
