@@ -15,6 +15,7 @@ const ignorePatterns = [
 
   // '*.@*', // nope, too broad: in some projects we _want_ to lint those.
 
+  '**/*.nolint/**',
   '/build/output/',
   '/dist.*',
   '/dist/',
